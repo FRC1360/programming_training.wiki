@@ -1,2 +1,2 @@
-0. [Home](Home)
-1. [Training Overview](Training-Overview)
+[Home](Home)
+[Training Overview](Training-Overview)
